@@ -1,0 +1,29 @@
+{
+  "n_obs": 4096,
+  "seed": 42,
+  "assets": [
+    "Asset_1",
+    "Asset_2",
+    "Asset_3",
+    "Asset_4"
+  ],
+  "high_freq": {
+    "copula": "clayton",
+    "theta": 2.5,
+    "lambda_L": 0.7579,
+    "lambda_U": 0.0
+  },
+  "med_freq": {
+    "copula": "student_t",
+    "df": 4.0,
+    "rho": 0.55,
+    "lambda_L": 0.2822,
+    "lambda_U": 0.2822
+  },
+  "low_freq": {
+    "copula": "gaussian",
+    "rho": 0.45,
+    "lambda_L": 0.0,
+    "lambda_U": 0.0
+  }
+}

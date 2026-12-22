@@ -1,0 +1,12 @@
+﻿# Python / PyCharm
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local raw downloads & large caches
+data/raw/
+*.parquet

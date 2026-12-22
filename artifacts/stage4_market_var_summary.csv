@@ -1,0 +1,10 @@
+scale,family,var95_pct,cvar95_pct,breaches_95,p_uc_95,p_ind_95
+raw_z,Gaussian_4D,0.85,1.14,135,0.1483,0.8914
+raw_z,StudentT_4D,0.84,1.18,137,0.104,0.9608
+raw_z,RVine_4D,0.83,1.21,139,0.071,0.7413
+HF,Gaussian_4D,0.82,1.06,142,0.0382,0.8433
+HF,StudentT_4D,0.82,1.12,141,0.0473,0.809
+HF,RVine_4D,0.82,1.13,142,0.0382,0.8433
+MRA_recon,Gaussian_4D,0.82,1.07,141,0.0473,0.809
+MRA_recon,StudentT_4D,0.84,1.12,137,0.104,0.9608
+MRA_recon,RVine_4D,0.82,1.11,145,0.0194,0.9474
